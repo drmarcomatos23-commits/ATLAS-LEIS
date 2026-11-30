@@ -8,15 +8,17 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-32-de-2026.aspx"
 id_fonte: "sefazsp-1529477"
-baixado_em: 2026-11-07
-modificado_na_fonte: "2026-11-04T13:40:04Z"
+baixado_em: 2026-11-30
+modificado_na_fonte: "2026-11-30T13:28:28Z"
 ---
 
 # Portaria SRE 32 de 2026
 
-# ​​​​​​​PORTARIA SRE 32, DE 26 DE JUNHO DE 2026
+# ​​​​​​​​PORTARIA SRE 32, DE 26 DE JUNHO DE 2026
 
 (DOE 29-06-2026​​)
+
+Revogada, a partir de 1º de abril de 2027​, pela Portaria [SRE-54/26](/Paginas/Portaria-SRE-54-de-2026.aspx)​, de 26-11-2026, DOE 27-11-2026.​
 
 Estabelece a base de cálcu​​lo na saída de produtos eletrônicos, eletroeletrônicos e eletrodomésticos, a que se refere o artigo 313-Z20 do Regulamento do ICMS.
 

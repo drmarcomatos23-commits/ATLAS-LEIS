@@ -8,17 +8,19 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-12-de-2026.aspx"
 id_fonte: "sefazsp-1529134"
-baixado_em: 2026-11-07
-modificado_na_fonte: "2026-11-04T13:36:48Z"
+baixado_em: 2026-11-30
+modificado_na_fonte: "2026-11-30T13:28:15Z"
 ---
 
 # Portaria SRE 12 de 2026
 
-​​​​
+​​​​​
 
 # PORTARIA SRE 12, DE 24 DE MARÇ​​O DE 2026
 
 (DOE 2​​5-03-2026)
+
+**Revogada**, a partir de 1º de abril de 2027​, pela Portaria [SRE-54/26](/Paginas/Portaria-SRE-54-de-2026.aspx)​, de 26-11-2026, DOE 27-11-2026.
 
 Estabelece a base de ​cálculo do imposto na saída de produtos da indústria alimentícia, a que se refere o artigo 313-X do Regulamento do ICMS.
 
