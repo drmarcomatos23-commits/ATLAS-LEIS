@@ -8,13 +8,13 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/pcat1022018.aspx"
 id_fonte: "sefazsp-1505357"
-baixado_em: 2026-11-09
-modificado_na_fonte: "2026-07-06T15:13:39Z"
+baixado_em: 2026-12-04
+modificado_na_fonte: "2026-12-02T17:27:36Z"
 ---
 
 # Portaria CAT 102 de 2018
 
-​​​
+​​​​
 Portaria CAT 102, de 14-11-2018
 
 Portaria CAT 102, de 14-11-2018
@@ -23,7 +23,7 @@ Portaria CAT 102, de 14-11-2018
 
 Dispõe sobre a emissão do Bilhete de Passagem Eletrônico - BP-e e do Documento Auxiliar do Bilhete de Passagem Eletrônico - DABPE, o credenciamento de contribuintes e dá outras providências
 
-​Com as **alterações**das Portarias [SRE-73​​​/25](/Paginas/Portaria-SRE-73-de-2025.aspx), de 04-11-2025 (DOE 05-11​-2025​)​​​​; [SRE-90​​​​​/25](/Paginas/Portaria-SRE-90-de-2025.aspx)​, de 10-1​2-2025 (DOE 11-12​​-2025​)​​​​; e [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026 (DOE 30-06​​-2026​)​​​​​​.​​
+​Com as **alterações**das Portarias [SRE-73​​​/25](/Paginas/Portaria-SRE-73-de-2025.aspx), de 04-11-2025 (DOE 05-11​-2025​)​​​​; [SRE-90​​​​​/25](/Paginas/Portaria-SRE-90-de-2025.aspx)​, de 10-1​2-2025 (DOE 11-12​​-2025​)​​​​; [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026 (DOE 30-06​​-2026​)​​​​​​; e [SRE-​55/26](/Paginas/Portaria-SRE-55-de-2026.aspx), de 30-11-2026 (DOE 01-12-2026).​​
 
 O Coordenador da Administração Tributária, tendo em vista o disposto no
 Ajuste SINIEF-1/17, de 07-04-2017, no artigo 67, § 1º, da Lei 6.374, de
@@ -153,9 +153,11 @@ Complementar federal 123/06, de 14-12-2016.
 >
 > 1 - o credenciamento para emissão do BP-e TM, realizado nos termos do artigo 2º, dispensará o contribuinte dos procedimentos previstos no inciso II do artigo ​​211 do RICMS;
 >
-> 2 - o prazo para autorização será de até 20 (vinte) dias corridos, após o término do mês de referência, respeitando-se os parâmetros dos manuais e notas técnicas aplicáveis;​ (Redação dada ao item pela Portaria [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026; DOE 30-06​​-2026​)​​​​​
+> 2 - o prazo para autorização será de até 20 (vinte) dias corridos, após o término do mês de referência, respeitando-se os parâmetros dos manuais e notas técnicas aplicáveis;​ (Redação dada ​ao item pela Portaria [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026; DOE 30-06​​-2026​)​​​​​
 >
 > 2 - o prazo pa​​​ra autorização do BP-e TM será de até 20 (vinte) dias corridos, após o término do mês de referência, respeitando-se os parâmetros dos manuais e nota​​s técnicas aplicáveis;
+>
+> 3 - deverá ser emitido no fim do ciclo de viagens de cada veículo transportador, conforme leiaute estabelecido no Manual de Orientação do Contribuinte - MOC do BP-e, cujas totalizações emitidas deverão conter: (Redação dada ao "caput" do item, ​mantidas as suas alíneas​​, pela Portaria [SRE-55/26](/Paginas/Portaria-SRE-55-de-2026.aspx)​​, de 30-11-2026; DOE 01-12​​-2026; produzindo efeitos desde 1º de novembro de 2026​​)​​​​
 >
 > 3 - deverá ser emitido no fim do ciclo de viagens de cada veículo transportador, conforme leiaute estabelecido em ato COTEPE, cujas totalizações emitidas deverão conter: (Redação dada ao item, ​mantidas as suas alíneas​​, pela Portaria [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026; DOE 30-06​​-2026​)​​​​​​​
 >
@@ -174,6 +176,8 @@ Complementar federal 123/06, de 14-12-2016.
 > > b) para o modal ferroviário, ou nas situações em que não seja possível identificar o veículo transportador, por estação de embarque, ficando dispensadas as informações por veículo transportador;
 
 > 5 - o tipo de emissão será realizado em contingência quando não for possível sua emissão e autorização regulares.
+>
+> ​
 
 § 7º - O BP-e de que trata o § 6º poderá ser emitido com totalizações mensais, hipótese em que o ciclo terá a duração de um mês do ano-calendário, quando não for possível sua emissão ao final de cada ciclo de viagens, devendo a data da competência a que se refere a totalização ser a data inicial do mês de referência. (Redação dada ao parágrafo pela Portaria [SRE-33/26](/Paginas/Portaria-SRE-33-de-2026.aspx)​​, de 29-06-2026; DOE 30-06​​-2026​)​​​​​​​
 
@@ -184,7 +188,9 @@ Complementar federal 123/06, de 14-12-2016.
 **DA EMISSÃO DO BP-e e DO DOCUMENTO AUXILIAR DO BILHETE DE PASSAGEM ELETRÔNICO
 - DABPE**
 
-**Artigo 7°** - O BP-e e o Documento Auxiliar do Bilhete de Passagem
+**Artigo 7º -** O BP-e e o Documento Auxiliar do Bilhete de Passagem Eletrônico - DABPE deverão ser emitidos conforme as disposições do Ajuste SINIEF 1/17 e observado o leiaute estabelecido no MOC do BP-e.​ (Redação dada ao "caput" do artigo​ pela Portaria [SRE-55/26](/Paginas/Portaria-SRE-55-de-2026.aspx)​​, de 30-11-2026; DOE 01-12-2026; produzindo efeitos desde 1º de novembro de 2026)​​​​
+
+Artigo 7° - O BP-e e o Documento Auxiliar do Bilhete de Passagem
 Eletrônico - DABPE deverão ser emitidos conforme as disposições do Ajuste
 SINIEF-1/17 e observado o leiaute estabelecido em Ato COTEPE.
 

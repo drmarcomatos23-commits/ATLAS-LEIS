@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Comunicado-SRE-11-de-2026.aspx"
 id_fonte: "sefazsp-1529941"
-baixado_em: 2026-12-02
-modificado_na_fonte: "2026-12-01T15:00:31Z"
+baixado_em: 2026-12-04
+modificado_na_fonte: "2026-12-04T15:00:36Z"
 ---
 
 # Comunicado SRE 11 de 2026

@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-28-de-2025.aspx"
 id_fonte: "sefazsp-1528098"
-baixado_em: 2026-11-07
-modificado_na_fonte: "2025-09-29T13:10:42Z"
+baixado_em: 2026-12-04
+modificado_na_fonte: "2026-12-02T17:28:46Z"
 ---
 
 # Portaria SRE 28 de 2025
@@ -20,11 +20,15 @@ modificado_na_fonte: "2025-09-29T13:10:42Z"
 
 Dispõe sobre a emissão da Declar​ação de Conteúdo Eletrônica - DC-e e da Declaração Auxiliar de Conteúdo Eletrônica - DACE.
 
-Com as **alterações** da Portaria [SRE-6​0/25](/Paginas/Portaria-SRE-60-de-2025.aspx), de 23-09-2025 (DOE 24-09-2025).​​​​​​​​​
+Com as **alterações** das Portarias [SRE-6​0/25](/Paginas/Portaria-SRE-60-de-2025.aspx), de 23-09-2025 (DOE 24-09-2025); ​​​e [SRE-​55/26](/Paginas/Portaria-SRE-55-de-2026.aspx), de 30-11-2026 (DOE 01-12-2026).
 
 O SUBSECRETÁRIO DA RECEITA ESTADUAL, tendo em vista o disposto no Ajuste SINIEF 05/21, de 8 de abril de 2021, e no Ajuste SINIEF 04/24, de 25 de abril de 2024, expede a seguinte portaria:
 
-**Artigo 1º** - A partir de 6 de abril de 2026, a pessoa física ou jurídica, não contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, deverá emitir, antes do início do transporte, a Declaração de Conteú​do Eletrônica - DC-e para documentar o transporte de bens e mercadorias, na hipótese de não ser exigida documentação fiscal, observando as formalidades e os procedimentos previstos no Ajuste SINIEF 05/21, de 8 de abril de 2021. (Redação dada ao "caput" do artigo pela Portaria [SRE-60​​​/25](/Paginas/Portaria-SRE-60-de-2025.aspx), de 23-09-2025, DOE 24-09​​​​​-2025)​​
+**Artigo 1º -** A pessoa física ou jurídica, não contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, deverá emitir a Declaração de Conteúdo Eletrônica - DC-e antes do início do transporte de bens e mercadorias, nas hipóteses e condições previstas no Ajuste SINIEF 05/21, de 8 de abril de 2021, e observado, além das formalidades e procedimentos previstos no ajuste, o disposto nesta portaria. (Redação dada ao artigo pela Portaria [SRE-55/26](/Paginas/Portaria-SRE-55-de-2026.aspx), de 30-11​-2026, DOE 01-12​​​​​-2026; produzindo efeitos desde 1º de novembro de 2026​)
+
+Parágrafo único - O credenciamento do usuário emitente de DC-e deverá observar as especificações e os critérios técnicos definidos no Manual de Orientação do Contribuinte da DC-e - MODC.​​​​
+
+Artigo 1º - A partir de 6 de abril de 2026, a pessoa física ou jurídica, não contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, deverá emitir, antes do início do transporte, a Declaração de Conteú​do Eletrônica - DC-e para documentar o transporte de bens e mercadorias, na hipótese de não ser exigida documentação fiscal, observando as formalidades e os procedimentos previstos no Ajuste SINIEF 05/21, de 8 de abril de 2021. (Redação dada ao "caput" do artigo pela Portaria [SRE-60​​​/25](/Paginas/Portaria-SRE-60-de-2025.aspx), de 23-09-2025, DOE 24-09​​​​​-2025)​​​
 
 Artigo 1º - A partir de 1º de outubro de 2025, a pessoa física ou jurídica, não contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre P​restações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, deverá emitir, antes do início do transporte, a Declaração de Conteúdo Eletrônica - DC-e para documentar o transporte de bens e mercadorias, na hipótese de não ser exigida documentação fiscal, observando as formalidades e os procedimentos previstos no Ajuste SINIEF 05/21, de 8 de abril de 2021.
 
