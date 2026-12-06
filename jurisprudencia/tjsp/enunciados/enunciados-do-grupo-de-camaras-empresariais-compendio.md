@@ -5,15 +5,15 @@ tipo: "Enunciado"
 data:
 versao_texto: "compêndio oficial em PDF do TJ-SP"
 fonte: "https://www.tjsp.jus.br/Download/Rodape/GrupoCamarasEmpresariaisEnunciados.pdf"
-baixado_em: 2026-11-13
+baixado_em: 2026-12-06
 ---
 
 # Enunciados do Grupo de Câmaras Empresariais
 
 T R I B U N A L  D E  J U S T I Ç A  D E  S Ã O  P A U L O
 ■ G A B I N E T E  D A  P R E S I D E N C I A  D E  D I R E I T O  P R I V A D O  –  G A P  2 . 2
-P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  – C E P :  0 1 0 1 8 - 010
-T el ef o n e:  4 8 0 2 . 9 0 2 0  – e- m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
+P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  –  C E P :  0 1 0 1 8 - 010
+T el ef o n e:  4 8 0 2 . 9 0 2 0  –  e - m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
 
 PRESIDÊNCIA DA SEÇÃO DE DIREITO PRIVADO
 
@@ -32,7 +32,7 @@ Enu n ci ad o X - apr o va do  n a  s e ss ã o r e al iz a da  ao s 0 9 de  se 
 pu bli c ad o no  D JE  n o s di a s 0 4. 10 . 20 1 9,  p p.  1 0- 26;  0 9. 1 0. 20 1 9,  p p. 4-20 e  16 / 10 /1 9,
 pp. 9- 24.
 Enu n ci ad o s X I e X II - a pr ov a do s na  s e ss ã o r ea liz a da a os  1 0 de  d ez e m bro  d e 2 01 9
-e pu bl ic ad o s no DJ E no  d ia  1 5. 0 1. 2 02 0 , p p. 88- 10 9;  2 2 .0 1. 2 02 0 , pp.  6-2 7  e
+e pu bl ic ad o s no DJ E no  d ia  1 5. 0 1. 2 02 0 , p p. 88- 10 9;  2 2 .0 1. 2 02 0 , pp.  6 -2 7  e
 29 / 01 /2 0 20 , pp . 4- 25.
 Enu n ci ad o s X III  e  XI V - a pro v ad o s n a s es s ão re a liz a d a ao s 11  d e f e ve re iro  d e
 20 2 0 e pu bl ic ad o s n o DJ E n o s dias  0 9. 0 3. 2 02 0,  p p. 3- 51; 1 1. 03 . 20 2 0, pp . 2- 50 e
@@ -60,8 +60,8 @@ independentemente de prorrogação, o que ocorrer primeiro. (Cancelado na sessã
 
 T R I B U N A L  D E  J U S T I Ç A  D E  S Ã O  P A U L O
 ■ G A B I N E T E  D A  P R E S I D E N C I A  D E  D I R E I T O  P R I V A D O  –  G A P  2 . 2
-P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  – C E P :  0 1 0 1 8 - 010
-T el ef o n e:  4 8 0 2 . 9 0 2 0  – e- m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
+P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  –  C E P :  0 1 0 1 8 - 010
+T el ef o n e:  4 8 0 2 . 9 0 2 0  –  e - m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
 
 Enunciado II – O prazo de 2 (dois) anos de supervisão judicial, previsto no art. 61, “caput”, da Lei n°
 11.101/05, tem início após o transcurso do prazo de carência fixado. (Cancelado na sessão de 27.04.2021)
@@ -105,8 +105,8 @@ do processo de execução fiscal, desde que comprovada a suspensão em face da f
 
 T R I B U N A L  D E  J U S T I Ç A  D E  S Ã O  P A U L O
 ■ G A B I N E T E  D A  P R E S I D E N C I A  D E  D I R E I T O  P R I V A D O  –  G A P  2 . 2
-P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  – C E P :  0 1 0 1 8 - 010
-T el ef o n e:  4 8 0 2 . 9 0 2 0  – e- m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
+P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  –  C E P :  0 1 0 1 8 - 010
+T el ef o n e:  4 8 0 2 . 9 0 2 0  –  e - m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
 
 Enunciado XII – Aplica-se a tese firmada pelo C. STJ quanto à taxatividade mitigada do rol do art. 1.015, do
 CPC, aos agravos de instrumento interpostos contra decisão que resulta em aumento do valor da causa.
@@ -132,7 +132,7 @@ registrada alheia, nome empresarial ou título do estabelecimento, dotado de suf
 ramo de atividade, como vocábulo de busca à divulgação de anúncios contratados junto a provedores de
 pesquisa na internet. (redação alterada na sessão de 12.12.2023).
 
-Enunciado XVIII – O pedido de recuperação judicial não suspende nem extingue pedido de falência
+Enunciado XVIII  – O pedido de recuperação judicial não suspende nem extingue pedido de falência
 ajuizado anteriormente, com fundamento no art. 94, III, da Lei n. 11.101/2005.
 
 Enunciado XIX – Após a vigência da Lei n. 14.112/2020, constitui requisito para a homologação do plano de
@@ -152,8 +152,8 @@ sem cognição exauriente, típica das ações de conhecimento, cujo crédito re
 
 T R I B U N A L  D E  J U S T I Ç A  D E  S Ã O  P A U L O
 ■ G A B I N E T E  D A  P R E S I D E N C I A  D E  D I R E I T O  P R I V A D O  –  G A P  2 . 2
-P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  – C E P :  0 1 0 1 8 - 010
-T el ef o n e:  4 8 0 2 . 9 0 2 0  – e- m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
+P a l á c i o  d a  J u s t i ç a  s / n º  -  6 º  a n d a r  –  S a l a  6 3 7  –  C E P :  0 1 0 1 8 - 010
+T el ef o n e:  4 8 0 2 . 9 0 2 0  –  e - m a i l :  p r es i d e n c i a . p r i v a d o @ t j s p . j u s . b r
 
 recuperacional ou ao rateio falimentar, não se sujeita à aplicação ao Tema 1076 fixado pelo STJ, possibilitando a
 fixação dos honorários advocatícios por equidade, nos termos do art. 85, § 8º, do CPC.
