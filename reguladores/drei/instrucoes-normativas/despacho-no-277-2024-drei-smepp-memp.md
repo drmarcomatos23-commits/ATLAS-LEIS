@@ -9,7 +9,7 @@ revogada: false
 versao_texto: "PDF publicado pelo DREI (inclui versões atualizadas/compiladas)"
 fonte: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas"
 arquivo: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/Despacho_Numerado_277in0225.pdf/@@display-file/file"
-baixado_em: 2026-11-26
+baixado_em: 2026-12-06
 ---
 
 # Despacho nº 277/2024/DREI/SMEPP-MEMP
@@ -48,7 +48,7 @@ ainda, em Língua Brasileira de Sinais (Libras).
 Art. 24. O cumprimento do disposto no art. 22 desta Lei habilita o tradutor e intérprete público a atuar em qualquer
 Estado e no Distrito Federal e a manter inscrição apenas no local de seu domicílio ou de atuação mais frequente.
 
-Art. 25. O concurso para aferição de aptidão de que trata o inciso IV do caput do art. 22 desta Lei:
+Art. 25. O concurso para aferição de aptidão  de que trata o inciso IV do caput do art. 22 desta Lei:
 I - será válido por prazo indefinido;
 II - incluirá prova escrita e prova oral, com simulação de interpretação consecutiva, para avaliar a compreensão das
 sutilezas e das dificuldades de cada um dos idiomas;
@@ -505,7 +505,7 @@ Sendo assim, em que consiste a profissão de tradutor e intérprete público e q
 
 21. De acordo com matéria publicada no portal Intérpretes Profissionais2, há uma demanda frequente para se saber a
 diferença entre tradutores e intérpretes, sendo as principais:
-(...) o intérprete é o profissional que faz a famosa tradução simultânea – traduz o que está sendo falado
+(...) o intérprete é o profissional que faz a famosa tradução simultânea  – traduz o que está sendo falado
 simultaneamente, ou seja, em tempo real (...) Cabe ao intérprete ouvir um orador e ao mesmo tempo reproduzi-lo em
 outro idioma, possibilitando assim a comunicação em tempo real entre pessoas que não falam a mesma língua. Esse
 tipo de profissional é muito procurado para eventos e congressos com oradores e participantes estrangeiros, sendo que
@@ -521,7 +521,7 @@ região, dialetos, ou até termos técnicos novos. Proporcionar aos ouvintes uma
 línguas diferentes é quase uma arte.
 Ao contratar um intérprete é muito importante conhecer o currículo do profissional, o seu conhecimento e a
 experiência que tem no segmento em que vai atuar. (Grifamos)
-O tradutor é o profissional que trabalha com a palavra escrita. É comum ser contratado para realizar a tradução de
+O tradutor é o profissional que trabalha com a palavra escrita . É comum ser contratado para realizar a tradução de
 documentos, livros, teses, contratos, ofícios, sites multilíngues, entre outros. Os tradutores juramentados, por sua
 vez, são pessoas que prestaram um concurso público e estão aptos a traduzir documentos jurídicos ou documentos
 pessoais (CNH, passaporte, certificados, históricos escolares, contratos, etc).

@@ -9,7 +9,7 @@ revogada: false
 versao_texto: "PDF publicado pelo DREI (inclui versões atualizadas/compiladas)"
 fonte: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas"
 arquivo: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/notaa_tcnicaa_seia_21253a_2020a_me.pdf/@@display-file/file"
-baixado_em: 2026-11-05
+baixado_em: 2026-12-06
 ---
 
 # Instrução Normativa DREI Nota Técnica SEI nº 21253/2020/ME
@@ -455,7 +455,7 @@ registro no âmbito da Junta Comercial sem o assentimento prévio daquele
 órgão. (Grifamos)
 
 37. Em decorrência do texto acima, revoga-se a Instrução Normativa nº  14, de 5 de dezembro
-de 2013, que trata dos ato s empresariais sujeitos à aprovação prévia dos órgãos e entidades
+de 2013, que trata dos a to s empresariais sujeitos à aprovação prévia dos órgãos e entidades
 governamentais para o posterior registro nas Juntas Comerciais, uma vez que o fundamento legal que
 amparava a exigência da aprovação prévia pelas Juntas Comerciais estava disposto no inciso VIII do art.
 35 da Lei nº  8.934, de 1994, contudo, tal dispositivo, conforme já exposto foi revogado pela Lei da
@@ -1051,23 +1051,23 @@ que entendeu que a ausência de reconhecimento de firma por si só não invalida
 RS (2016/0019400-1). Veja-se:
 
 CIVIL E PROCESSUAL CIVIL. DIREITO D E FAMÍLIA E SUCESSÓRIO NO
-CÓDIGO CIVIL D E 19 16 . OMISSÃO O U OBSCU RIDADE N O JULGADO.
-IN OCORRÊ N CIA. FU N DAME N TAÇÃO SU C I N T A , M A S SUFICIENTE.
-P ROCU RAÇÃO S E M OB SERVÂN CIA D E F ORM ALIDADE LEGAL.
+CÓDIGO CIVIL D E 19 16 . OM ISSÃO O U OBSCU RIDADE N O JULGADO.
+IN OCORRÊ N CIA. F U N DAM E N TAÇÃO SU C I N T A , M A S SUFICIENTE.
+P ROCU RAÇÃO S E M OB S ERVÂN CIA D E F ORM ALIDADE LEGAL.
 AU S ÊN CIA D E RECON HECIMEN TO D E F I R M A D A ASSINATURA.
 IRRELEVÂNCIA. AUTENTICIDADE COMPROVADA POR PROVA PERICIAL
-GRAFOTÉCNICA. CE SSÃO D E QU OTAS D E SOCIEDADE EMPRESÁRIA
-E N T RE SÓCIOS CÔNJUGES CASADOS SO B O REGIME D A COMUNHÃO
-UNIVERSAL D E BE N S. NULIDADE D A DOAÇÃO. COMUNICABILIDADE,
+GRAFOTÉCNICA. CE SSÃO D E QU OTAS D E SOCIE DADE EMPRESÁRIA
+E N T RE SÓCIOS CÔN JU GES CASADOS SO B O REGIME D A COMUNHÃO
+UNIVERSAL D E BE N S. N U LIDADE D A DOAÇÃO. COMUNICABILIDADE,
 COPROPRIEDADE E COMPOSSE INCOMPATÍVEIS COM A DOAÇÃO ENTRE
 OS CÔNJUGES. SUCESSÃO HEREDITÁRIA. ASCENDENTE VIVO AO TEMPO
 DO FALECIMENTO. ORDEM DA VOCAÇÃO HEREDITÁRIA. EXCLUSÃO DO
 CÔNJUGE, A QUEM SE RESERVA A MEAÇÃO. DEFERIMENTO DA OUTRA
-PART E A O HERDEIRO. DISSÍDIO JURISPRUDENCIAL PREJUDICADO.1-
+PART E A O HE RDE IRO. DISSÍDIO JURISPRUDENCIAL PREJUDICADO.1-
 Ação ajuizada em 08/10/2004. Recurso especial interposto em 10/09/2015 e atribuído
 à Relatora em 25/08/2016.2- Os propósitos recursais consistem em definir: (i) se houve
 omis s ão o u obscuridade relevante n o acórdão recorrido; (ii) s e e r a e xig íve l o
-reconhecimento de firma na procuração outorgada pela falecida que serviu de
+reconhecimento de firma na procuração outorgada pela falecida que se rviu de
 base à cessão de quotas que s e pretende nulificar; (iii) se foi nula a doação de
 bens havida entre o s cônjuges casados e m regime d e comunhão universal d e bens,
 seja ao fundamento de impossibilidade do objeto, s eja a o fundamento d e desrespeito
@@ -1076,8 +1076,8 @@ Nota Técnica 21253 (8394427)         SEI 19974.100117/2020-65 / pg. 18
 ao quinhão de herdeiro necessário.3 - N ão há omissão no julgado que, conquanto de
 mo d o s ucinto e se valendo d e fundamentação p e r relationem, efetivamente se
 pronuncia sobre as questões suscitadas pela parte.4 - A procuração outorgada pelo
-mandante s e m q ue te nha s id o reconhecida a firma d e s u a assinatura não
-invalida, p o r si só, o mandato, especialmente s e a dúvida eventualmente
+mandante s e m q ue te nha s id o re conhe cida a firma d e s u a assinatura não
+invalida, p o r si só, o mandato, e spe cialme nte s e a dúvida eventualmente
 existente acerca da autenticidade do documento vier a ser dirimida por prova
 suficiente, como a perícia grafotécnica.5- É nula a doação entre cônjuges casados
 sob o regime da comunhão universal de bens, na medida em que a hipotética doação
@@ -1089,7 +1089,7 @@ ressalvando-se em relação a ele, todavia, a sua meação, de modo que, reconhe
 nulidade da doação entre cônjuges casados s ob o regime d a comunhão universal de
 bens, deve ser reservada a meação do cônjuge sobrevivente e deferida aos herdeiros
 necessários a outra metade.7 - O provimento d o recurs o es pecial p o r u m dos
-fundamentos to r na des piciendo o exame d o s d e ma is s us citados p e l a parte.
+fundamentos t o r na des piciendo o exame d o s d e ma is s us citados p e l a parte.
 Precedentes.8- Recurso especial conhecido e parcialmente provido, a fim d e julgar
 procedente o pedido formulado n a petição inicial e declarar a nulidade d a doação
 realizada entre os cônjuges. (Grifamos)
@@ -1694,9 +1694,9 @@ qual foi criada a cooperativa, promovendo sua conversão na entidade societária
 comento:
 
 ADMINISTRATIVO. MANDADO D E SEGURANÇA. TRANSFORMAÇÃO DE
-COOPERATIVA E M SOCIEDADE LIMITADA. ALTERAÇÃO D A RAZÃO
-SOCIAL N O CN P J. INDEFERIMENTO P E L A DELEGACIA D A RECEITA
-FE DE RAL. EXIGÊN CIA ILE GAL D E LIQU IDAÇÃO D A COOPERATIVA.
+COOPERATIVA E M SOCIE DADE LIMITADA. ALT E RAÇÃO D A RAZÃO
+SOCIAL N O CN P J. INDEFERIMENTO P E L A DE LE GACIA D A RECEITA
+FE DE RAL. E XIGÊ N CIA ILE GAL D E LIQU IDAÇÃO D A COOPERATIVA.
 SEGURANÇA CONCEDIDA. 1. Está configurada a ilegalidade do cancelamento do
 CNPJ provisório da impetrante, porque não é exigível a liquidação da cooperativa
 para caracterizar sua dissolução, uma vez que o inciso IV do art. 63 da Lei 5.764/71,
@@ -2483,7 +2483,7 @@ nos cargos de síndico de massas falidas, também estão aptas a desempenhar
 as funções de liquidante. (Grifamos)
 
 174. Corroborando com a maior parte da doutrina, Conselho da Justiça Federal (CJF), em 7 de
-junho de 2019, por meio da III Jornada de Direito Empresarial aprovou 34 enunciados[16] que visam
+junho de 2019, por meio da III Jornada de Direito Empresarial aprovou 34 enunciados[1 6 ] que visam
 contribuir com a interpretação de dispositivos legais relativos ao Direito Comercial e, dentre eles ficou
 consignado que o cargo de liquidante pode ser ocupado por pessoa física ou jurídica. Veja-se:
 
@@ -2874,43 +2874,43 @@ ULYSSES CESAR AMARO DE MELO
 Secretário Substituto
 
 _____________
-[1] FERRAZ JUNIOR, Tercio Sampaio. Sigilo de Dados: o Direito à Privacidade e os Limites à Função Fiscalizadora do
-Estado. In PIZOLIO, Reinaldo e GAVALDÃO JR, Jayr Viégas (coord.). Sigilo Fiscal e Bancário. São Paulo: Quartier Latin,
+[1] FERRAZ JUNIOR, Tercio  Sampaio . Sig ilo  de Dado s: o  Direito  à Privacidade e o s Limites à Função  Fiscalizado ra do
+Estado . In PIZOLIO, Reinaldo  e GAVALDÃO JR, Jayr Viég as (co o rd.). Sig ilo  Fiscal e Bancário . São  Paulo : Quartier Latin,
 2005, p. 28-29.
-[2] CAVALI, Cássio. Nome empresarial e a Normatização do DNRC. Revista dos Tribunais. Volume 912, p. 213 e ss.
-[3] CARVALHOSA, Modesto e KUYVEN, Fernando. Tratado de Direito Empresarial. 2ª edição, vol. III. São Paulo: RT,
+[2] CAVALI, Cássio . No me empresarial e a No rmatização  do  DNRC. Revista do s Tribunais. Vo lume 912, p. 213 e ss.
+[3] CARVALHOSA, Mo desto  e KUYVEN, Fernando . Tratado  de Direito  Empresarial. 2ª edição , vo l. III. São  Paulo : RT,
 2018, p. 242.
-[4] https://ww2.stj.jus.br/processo/pesquisa/?
-termo=resp+1.787.027&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO
-[5] https://www.1cartoriosjc.com.br/?pG=X19wYWdpbmFz&idPagina=83
-[6 ] https://www.conjur.com.br/2014-jun-04/armando-rovai-associacao-transformada-sociedade
-[7] CARVALHOSA, Modesto; AZEVEDO, Antônio Junqueira de (Coord). Comentários ao Código Civil: parte especial–do
-direito de empresa.  2ed.Vol.13. SãoPaulo: Editora Saraiva, 2005
-[8]  https://www.migalhas.com.br/depeso/157425/possibilidade-juridica-de-transformacao-de-uma-associacao-ou-
-sociedade-cooperativa-em-sociedade-empresaria
-[9 ] https://ndmadvogados.jusbrasil.com.br/artigos/740002171/empresas-de-credito-diferencas-praticas-entre-esc-e-scd?
+[4] https://ww2.stj.jus.br/pro cesso /pesquisa/?
+termo =resp+1.787.027&aplicacao =pro cesso s.ea&tipo Pesquisa=tipo PesquisaGenerica&chko rdem=DESC&chkMo rto =MORTO
+[5] https://www.1carto rio sjc.co m.br/?pG=X19wYWdpbmFz&idPag ina=83
+[6 ] https://www.co njur.co m.br/2014-jun-04/armando -ro vai-asso ciacao -transfo rmada-so ciedade
+[7] CARVALHOSA, Mo desto ; AZEVEDO, Antô nio  Junqueira de (Co o rd). Co mentário s ao  Có dig o  Civil: parte especial–do
+direito  de empresa.  2ed.Vo l.13. São Paulo : Edito ra Saraiva, 2005
+[8]  https://www.mig alhas.co m.br/depeso /157425/po ssibilidade-juridica-de-transfo rmacao -de-uma-asso ciacao -o u-
+so ciedade-co o perativa-em-so ciedade-empresaria
+[9 ] https://ndmadvo g ado s.jusbrasil.co m.br/artig o s/740002171/empresas-de-credito -diferencas-praticas-entre-esc-e-scd?
 ref=feed
-[10 ] https://www.jota.info/opiniao-e-analise/artigos/empresa-simples-de-credito-notas-iniciais-a-lei-complementar-no-167-
+[10 ] https://www.jo ta.info /o piniao -e-analise/artig o s/empresa-simples-de-credito -no tas-iniciais-a-lei-co mplementar-no -167-
 2019-19052019
-[11] https://www.migalhas.com.br/depeso/326510/prorrogacao-do-prazo-para-integralizacao-do-capital-nas-sociedades-
+[11] https://www.mig alhas.co m.br/depeso /326510/pro rro g acao -do -prazo -para-integ ralizacao -do -capital-nas-so ciedades-
 limitadas
-[12] GALVÃO, Vitor Turton Lopes. A Empresa Individual de Responsabilidade Limitada e a exigência de capital
-mínimo para sua constituição. Conteúdo Jurídico, Brasília-DF: 25 abr. 2016. Disponível em:
-< http://www.conteudojuridico.com.br/?artigos&ver=2.55727&seo=1> .
-[13] RAMOS, André Luiz Santa Cruz. Direito Empresarial. 7. ed. rev. e atual. Rio de Janeiro: Forense; São Paulo: Método,
+[12] GALVÃO, Vito r Turto n Lo pes. A Empresa Individual de Respo nsabilidade Limitada e a exig ência de capital
+mínimo  para sua co nstituição . Co nteúdo  Jurídico , Brasília-DF: 25 abr. 2016. Dispo nível em:
+< http://www.co nteudo juridico .co m.br/?artig o s&ver=2.55727&seo =1> .
+[13] RAMOS, André Luiz Santa Cruz. Direito  Empresarial. 7. ed. rev. e atual. Rio  de Janeiro : Fo rense; São  Paulo : Méto do ,
 2017.
-[14] EIZIRIK, Nelson. A Lei das S/A Comentada. Volume III. São Paulo, Ed. Quartier Latin, 2011, p. 167.
-[15] PENTEADO, Mauro Rodrigues. Dissolução e liquidação de sociedades. 2 ed. São Paulo: Saraiva, 2000. pp. 268 e 271.
+[14] EIZIRIK, Nelso n. A Lei das S/A Co mentada. Vo lume III. São  Paulo , Ed. Quartier Latin, 2011, p. 167.
+[15] PENTEADO, Mauro  Ro drig ues. Disso lução  e liquidação  de so ciedades. 2 ed. São  Paulo : Saraiva, 2000. pp. 268 e 271.
 Nota Técnica 21253 (8394427)         SEI 19974.100117/2020-65 / pg. 49
 
-[16 ] Disponível em: https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/centro-de-estudos-judiciarios-1/publicacoes-
-1/jornadas-de-direito-comercial/enunciados-aprovados-iii-jdc-revisados.pdf/view
-[17] GONÇALVES NETO, Alfredo de Assis. Lições de Direito Societário: sociedade anônima. 1ª ed. Vol. II – São Paulo:
-Editora Juarez de Oliveira, 2005.
-[18] MOTA, Fernando de Andrade. Restrição do Direito de Voto na Sociedade Limitada in Revista de Direito 164/165. – São
-Paulo: Malheiros Editores. 2013.
-[19 ] DINIZ, Maria Helena. Curso de direito civil brasileiro, volume 3: teoria das obrigações contratuais e extracontratuais–
-25ed. Reformulada –São Paulo: Saraiva, 2009
+[16 ] Dispo nível em: https://www.cjf.jus.br/cjf/co rreg edo ria-da-justica-federal/centro -de-estudo s-judiciario s-1/publicaco es-
+1/jo rnadas-de-direito -co mercial/enunciado s-apro vado s-iii-jdc-revisado s.pdf/view
+[17] GONÇALVES NETO, Alfredo  de Assis. Liçõ es de Direito  So cietário : so ciedade anô nima. 1ª ed. Vo l. II – São  Paulo :
+Edito ra Juarez de Oliveira, 2005.
+[18] MOTA, Fernando  de Andrade. Restrição  do  Direito  de Vo to  na So ciedade Limitada in Revista de Direito  164/165. – São
+Paulo : Malheiro s Edito res. 2013.
+[19 ] DINIZ, Maria Helena. Curso  de direito  civil brasileiro , vo lume 3: teo ria das o brig açõ es co ntratuais e extraco ntratuais–
+25ed. Refo rmulada –São  Paulo : Saraiva, 2009
 Documento assinado eletronicamente por Ulysses César Amaro de Melo,
 Secretário(a) Substituto(a), em 08/06/2020, às 17:22, conforme horário
 oficial de Brasília, com fundamento no art. 6º, § 1º, do Decreto nº 8.539, de 8
@@ -2927,5 +2927,5 @@ A autenticidade deste documento pode ser conferida no site
 http://sei.fazenda.gov.br/sei/controlador_externo.php?
 acao=documento_conferir&id_orgao_acesso_externo=0, informando o código
 verificador 8394427 e o código CRC 2D793228.
-Referência: Processo nº  19974.100117/2020-65. SEI nº  8394427
+Referência: Pro cesso  nº  19974.100117/2020-65. SEI nº  8394427
 Nota Técnica 21253 (8394427)         SEI 19974.100117/2020-65 / pg. 50

@@ -9,7 +9,7 @@ revogada: false
 versao_texto: "PDF publicado pelo DREI (inclui versões atualizadas/compiladas)"
 fonte: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas"
 arquivo: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/SEI_48186728_Nota_Tecnica_para_Atos_Normativos_3.pdf/@@display-file/file"
-baixado_em: 2026-11-26
+baixado_em: 2026-12-06
 ---
 
 # Instrução Normativa DREI Nota Técnica para Atos Normativos SEI nº 3/2025/MEMP
@@ -32,7 +32,7 @@ SUMÁRIO EXECUTIVO
 por ﬁnalidade regulamentar os critérios de análise para veriﬁcação de iden7dade e semelhança de nomes
 empresariais, no âmbito das Juntas Comerciais das respec7vas unidades federa7vas do Brasil, assim como
 balizar o processo recursal da matéria subme7da a análise desta Diretoria Nacional de Registro Empresarial
-e Integração (DREI), e para tanto revoga os arts. 18 a 26 da Instrução Normativa DREI nº 81, de 10 de junho
+e Integração (DREI), e para tanto revoga os arts. 18 a 26 da Instrução Normativa DREI n º 81, de 10 de junho
 de 2020, que dispõe sobre as normas e diretrizes gerais do Registro Público de Empresas, bem como
 regulamenta as disposições do Decreto n. 1.800, de 30 de janeiro de 1996.
 2. Esta Diretoria, no decorrer de suas a7vidades, se deparou por diversas vezes com situações

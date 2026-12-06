@@ -9,7 +9,7 @@ revogada: false
 versao_texto: "PDF publicado pelo DREI (inclui versões atualizadas/compiladas)"
 fonte: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas"
 arquivo: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/nota_tcnica_sei_8286_2020_me.pdf/@@display-file/file"
-baixado_em: 2026-11-26
+baixado_em: 2026-12-06
 ---
 
 # Instrução Normativa DREI Nota Técnica SEI nº 8286/2020/ME
@@ -497,9 +497,9 @@ Nota Técnica 8286 (6849494)         SEI 19974.100268/2020-13 / pg. 9
 Secretário Substituto
 
 ________
-[1] Procedimento de autorização descrito no sítio eletrônico da ANAC: https://www.anac.gov.br/assuntos/setor-
-regulado/empresas/empresas-estrangeiras/empresas-estrangeiras.
-[2] https://www.anac.gov.br/assuntos/setor-regulado/empresas/servicos-aereos-publicos
+[1] Pro cedimento  de auto rização  descrito  no  sítio  eletrô nico  da ANAC: https://www.anac.g o v.br/assunto s/seto r-
+reg ulado /empresas/empresas-estrang eiras/empresas-estrang eiras.
+[2] https://www.anac.g o v.br/assunto s/seto r-reg ulado /empresas/servico s-aereo s-publico s
 Documento assinado eletronicamente por Ulysses César Amaro de Melo,
 Secretário(a) Substituto(a), em 18/03/2020, às 10:36, conforme horário
 oficial de Brasília, com fundamento no art. 6º, § 1º, do Decreto nº 8.539, de 8
@@ -516,5 +516,5 @@ A autenticidade deste documento pode ser conferida no site
 http://sei.fazenda.gov.br/sei/controlador_externo.php?
 acao=documento_conferir&id_orgao_acesso_externo=0, informando o código
 verificador 6849494 e o código CRC C18FC69A.
-Referência: Processo nº  19974.100268/2020-13. SEI nº  6849494
+Referência: Pro cesso  nº  19974.100268/2020-13. SEI nº  6849494
 Nota Técnica 8286 (6849494)         SEI 19974.100268/2020-13 / pg. 10
