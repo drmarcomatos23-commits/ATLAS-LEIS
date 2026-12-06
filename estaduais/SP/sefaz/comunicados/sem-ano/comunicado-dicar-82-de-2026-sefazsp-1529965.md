@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Comunicado-DICAR-82-de-2026.aspx"
 id_fonte: "sefazsp-1529965"
-baixado_em: 2026-12-05
-modificado_na_fonte: "2026-12-05T15:00:55Z"
+baixado_em: 2026-12-06
+modificado_na_fonte: "2026-12-06T15:00:54Z"
 ---
 
 # Comunicado DICAR 82 de 2026
