@@ -1,0 +1,104 @@
+---
+titulo: "Portaria n.º 212/2026 - GPM, de 25 de novembro"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 212/2026 - GPM, de 25 de novembro"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 3.137.821,35, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no DO de 26/11/2026."
+data_publicacao: 2026-11-26
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12307"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12307/view"
+id_fonte: "santos-legis-12307"
+baixado_em: 2026-12-07
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 212/2026 - GPM, de 25 de novembro
+
+PORTARIA N.º 212 / 2026 - GPM
+DE 25 DE NOVEMBRO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA
+IMPORTÂNCIA DE R$ 3.137.821,35, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO
+DE 2025.
+
+ROGÉRIO SANTOS, Prefeito Municipal de Santos, usando das atribuições que lhe foram conferidas pelo Artigo 5º, §
+2º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+19.10.27.812.0031.2160.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     960,00
+19.10.27.812.0031.2160.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     850,00
+19.10.27.812.0031.2160.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     28.859,80
+TOTAL 0031               30.669,80
+
+14.10.12.361.0020.2093.3.3.90.00 EDUCACAO BASICA       102.412,98
+14.10.12.365.0020.2092.3.3.90.00 EDUCACAO BASICA       79.326,20
+14.10.12.365.0020.2257.3.3.50.00 EDUCACAO BASICA       2.077.657,12
+14.10.12.306.0020.2097.3.3.90.00 EDUCACAO BASICA       42.950,00
+TOTAL 0020               2.302.346,30
+
+45.10.15.452.0114.2069.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     39.228,60
+45.10.15.452.0114.2068.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     518,56
+TOTAL 0114               39.747,16
+
+35.10.04.126.0117.2851.3.3.90.00
+PLANEJAMENTO ORÇAMENTARIO, TECNOLOGIA E
+INOVAÇÃO 215.775,35
+
+TOTAL 0117               215.775,35
+
+40.10.08.122.0073.2000.3.3.50.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 26.000,00
+40.10.08.122.0073.2151.3.3.90.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 23.282,74
+TOTAL 0073               49.282,74
+
+49.11.28.846.0000.0041.3.1.90.00 OPERACOES ESPECIAIS       500.000,00
+TOTAL 0000               500.000,00
+
+TOTAL                  3.137.821,35
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações
+orçamentárias a seguir:
+
+19.10.27.812.0031.1141.4.4.90.00 ESPORTE E QUALIDADE DE VIDA     18.551,72
+19.10.27.812.0031.2000.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     12.118,08
+TOTAL 0031               30.669,80
+
+14.10.12.361.0020.2000.3.3.90.00 EDUCACAO BASICA       224.689,18
+14.10.12.361.0020.2169.3.3.90.00 EDUCACAO BASICA       164.949,56
+14.10.12.361.0020.2191.3.3.90.00 EDUCACAO BASICA       1.670.509,23
+14.10.12.365.0020.2187.3.3.90.00 EDUCACAO BASICA       242.198,33
+TOTAL 0020               2.302.346,30
+
+45.10.15.452.0114.2069.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     1.000,00
+45.10.15.452.0114.2069.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     28.228,60
+45.10.15.452.0114.2069.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     10.000,00
+45.10.15.452.0114.2068.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     518,56
+TOTAL 0114               39.747,16
+
+35.10.04.126.0117.1851.4.4.90.00
+PLANEJAMENTO ORÇAMENTARIO, TECNOLOGIA E
+INOVAÇÃO 215.775,35
+
+TOTAL 0117               215.775,35
+
+40.10.08.122.0073.2000.3.3.90.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 49.282,74
+TOTAL 0073               49.282,74
+
+49.11.28.846.0000.0036.3.1.90.00 OPERACOES ESPECIAIS       500.000,00
+TOTAL 0000               500.000,00
+
+TOTAL                 3.137.821,35
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 25 de novembro de 2026.
+Registre-se, publique-se e cumpra-se.
+
+ROGÉRIO SANTOS
+Prefeito de Santos
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão

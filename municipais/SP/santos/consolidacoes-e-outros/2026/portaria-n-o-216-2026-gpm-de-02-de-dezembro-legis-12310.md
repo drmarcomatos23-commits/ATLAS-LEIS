@@ -1,0 +1,156 @@
+---
+titulo: "Portaria n.º 216/2026 - GPM, de 02 de dezembro"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 216/2026 - GPM, de 02 de dezembro"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 2.723.818,98, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no DO de 03/12/2026."
+data_publicacao: 2026-12-03
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12310"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12310/view"
+id_fonte: "santos-legis-12310"
+baixado_em: 2026-12-07
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 216/2026 - GPM, de 02 de dezembro
+
+PORTARIA N.º 216 / 2026 - GPM
+DE 02 DE DEZEMBRO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE
+R$ 2.723.818,98, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025.
+
+ROGÉRIO SANTOS, Prefeito Municipal de Santos, usando das atribuições que lhe foram conferidas pelo Artigo 5º, § 2º, da Lei
+nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+19.10.27.812.0031.2000.4.4.90.00
+ESPORTE E QUALIDADE DE
+VIDA     119.205,00
+
+19.10.27.812.0031.2160.3.3.90.00
+ESPORTE E QUALIDADE DE
+VIDA     850,00
+
+19.10.27.812.0031.2160.3.3.90.00
+ESPORTE E QUALIDADE DE
+VIDA     14.887,63
+
+TOTAL 0031               134.942,63
+
+14.10.12.365.0020.2092.3.3.90.00 EDUCACAO BASICA       35.514,25
+14.10.12.306.0020.2097.3.3.90.00 EDUCACAO BASICA       85.000,00
+14.10.12.306.0020.2097.3.3.90.00 EDUCACAO BASICA       647.888,24
+TOTAL 0020               768.402,49
+
+17.12.16.482.0100.1460.4.4.90.00
+ELABORAÇÃO DE ELEMENTOS LICITATÓRIOS E FISCALIZAÇÃO DA
+EXECUÇÃO DE OBRAS PÚBLICAS E PARTICULARES 850.000,00
+
+TOTAL 0100               850.000,00
+
+20.10.13.392.0046.2000.3.3.90.00
+PROMOCAO DA
+CULTURA       165.000,00
+
+20.10.13.392.0046.2000.3.3.90.00
+PROMOCAO DA
+CULTURA       50.000,00
+
+TOTAL 0046               215.000,00
+
+27.10.06.181.0101.2000.3.3.90.00
+AÇÕES INTEGRADAS EM
+SEGURANÇA PÚBLICA   5.200,00
+
+TOTAL 0101               5.200,00
+
+45.10.15.452.0114.3035.3.3.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     250.273,86
+
+TOTAL 0114               250.273,86
+
+49.11.28.846.0000.0041.3.1.90.00 OPERACOES ESPECIAIS       500.000,00
+TOTAL 0000               500.000,00
+
+TOTAL                  2.723.818,98
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações orçamentárias a
+seguir:
+
+19.10.27.812.0031.1141.4.4.90.00
+ESPORTE E QUALIDADE DE
+VIDA     118.245,00
+
+19.10.27.812.0031.2000.3.3.90.00
+ESPORTE E QUALIDADE DE
+VIDA     960,00
+
+19.10.27.812.0031.2000.3.3.90.00
+ESPORTE E QUALIDADE DE
+VIDA     15.737,63
+
+TOTAL 0031               134.942,63
+
+14.10.12.361.0020.2093.3.3.90.00 EDUCACAO BASICA       1.312,81
+14.10.12.365.0020.2187.3.3.90.00 EDUCACAO BASICA       1.223,02
+14.10.12.367.0020.2170.3.3.90.00 EDUCACAO BASICA       4.000,00
+14.10.12.361.0020.2000.3.3.90.00 EDUCACAO BASICA       20.603,67
+14.10.12.361.0020.2000.4.4.90.00 EDUCACAO BASICA       4.980,76
+14.10.12.365.0020.1200.4.4.90.00 EDUCACAO BASICA       3.393,99
+14.10.12.361.0020.2000.3.3.90.00 EDUCACAO BASICA       85.000,00
+14.10.12.361.0020.2191.3.3.90.00 EDUCACAO BASICA       647.888,24
+TOTAL 0020               768.402,49
+
+17.12.16.482.0100.2205.3.3.90.00
+ELABORAÇÃO DE ELEMENTOS LICITATÓRIOS E FISCALIZAÇÃO DA
+EXECUÇÃO DE OBRAS PÚBLICAS E PARTICULARES 850.000,00
+
+TOTAL 0100               850.000,00
+
+20.10.13.392.0046.2000.4.4.90.00
+PROMOCAO DA
+CULTURA       165.000,00
+
+20.10.13.392.0046.2034.3.3.90.00
+PROMOCAO DA
+CULTURA       50.000,00
+
+TOTAL 0046               215.000,00
+
+27.10.06.181.0101.2012.3.3.90.00
+AÇÕES INTEGRADAS EM
+SEGURANÇA PÚBLICA   5.200,00
+
+TOTAL 0101               5.200,00
+
+45.10.15.452.0114.3035.3.3.50.00
+SERVIÇOS DE ZELADORIA
+URBANA     98.027,90
+
+45.10.15.452.0114.3035.4.4.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     152.245,96
+
+TOTAL 0114               250.273,86
+
+49.11.28.846.0000.0036.3.1.90.00 OPERACOES ESPECIAIS       500.000,00
+TOTAL 0000               500.000,00
+
+TOTAL                 2.723.818,98
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 02 de dezembro de 2026.
+Registre-se, publique-se e cumpra-se.
+
+ROGÉRIO SANTOS
+Prefeito de Santos
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão
