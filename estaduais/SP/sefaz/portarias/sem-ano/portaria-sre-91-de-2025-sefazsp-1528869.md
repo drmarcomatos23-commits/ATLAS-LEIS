@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-91-de-2025.aspx"
 id_fonte: "sefazsp-1528869"
-baixado_em: 2026-11-07
-modificado_na_fonte: "2026-01-14T15:00:14Z"
+baixado_em: 2026-12-07
+modificado_na_fonte: "2026-12-07T12:03:25Z"
 ---
 
 # Portaria SRE 91 de 2025
@@ -20,9 +20,13 @@ modificado_na_fonte: "2026-01-14T15:00:14Z"
 
 Fixa valor mínimo para o cálculo do ICMS nas operações com revestimento cerâmico classificado como "Extra" ou "Tipo A".
 
+Com as **alterações** da Portaria [SRE-57/26](/Paginas/Portaria-SRE-57-de-2026.aspx), de 01-12-2026 (DOE 02-12-2026).
+
 O SUBSECRETÁRIO ADJUNTO DA RECEITA ESTADUAL, respondendo pelo expediente da Subsecretaria da Receita Estadual, tendo em vista o disposto no artigo 30 da Lei nº 6.374, de 1º de março de 1989, e no artigo 46 do Regulamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - RICMS, aprovado pelo Decreto nº 45.490, de 30 de novembro de 2000, expede a seguinte portaria:
 
-**Artigo 1º** - No período de 1º de janeiro de 2026 a 31 de dezembro de 2026, o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incidente sobre as operações efetuadas com revestimentos cerâmicos, classificados como "Extra" ou "Tipo A", na posição 6907 da Nomenclatura Comum do Mercosul - Sistema Harmonizado - NCM/SH, deverá ser calculado sobre o valor mínimo de R$ 12,10/m².
+**Artigo 1º -** No período de 1º de janeiro de 2026 a 31 de janeiro de 2027, o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Pre​​stações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incidente sobre as operações efetuadas com revestimentos cerâmicos, classificados como “Extra” ou “Tipo A”, na posição 6907 da Nomenclatura Comum do Mercosul - NCM, deverá ser calculado sobre o valor mínimo de R$ 12,10/m²​. (Redação dada ao "caput" do artigo pela Portaria [SRE-57/26](/Paginas/Portaria-SRE-57-de-2026.aspx)​, de 01-12-2026, DOE 02-12-2026​​​)
+
+Artigo 1º - No período de 1º de janeiro de 2026 a 31 de dezembro de 2026, o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermu​​nicipal e de Comunicação - ICMS incidente sobre as operações efetuadas com revestimentos cerâmicos, classificados como "Extra" ou "Tipo A", na posição 6907 da Nomenclatura Comum do Mercosul - Sistema Harmonizado - NCM/SH, deverá ser calculado sobre o valor mínimo de R$ 12,10/m².
 
 § 1º - O imposto será calculado sobre o valor da operação quando este for superior ao mínimo fixado no "caput".
 
