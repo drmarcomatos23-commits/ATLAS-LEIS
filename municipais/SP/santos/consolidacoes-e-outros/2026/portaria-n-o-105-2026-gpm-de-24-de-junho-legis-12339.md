@@ -1,0 +1,133 @@
+---
+titulo: "Portaria n.º 105/2026 - GPM, de 24 de junho"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 105/2026 - GPM, de 24 de junho"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 626.835,54, AUTORIZADO PELO ARTIGO 5º, INCISO III, § 2º E § 4º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no DO de 24/06/2026."
+data_publicacao: 2026-06-24
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12339"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12339/view"
+id_fonte: "santos-legis-12339"
+baixado_em: 2026-12-08
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 105/2026 - GPM, de 24 de junho
+
+PORTARIA N.º 105 / 2026 - GPM
+DE 24 DE JUNHO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA
+DE R$ 626.835,54, AUTORIZADO PELO ARTIGO 5º, INCISO III, § 2º E § 4º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE
+2025.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU, Prefeita Municipal de Santos em exercício, usando das atribuições que
+lhe foram conferidas pelo Artigo 5º, inciso III, § 2º e § 4º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+14.10.12.122.0020.1900.4.4.90.00 EDUCACAO BASICA       25.719,48
+14.10.12.122.0020.1900.3.3.90.00 EDUCACAO BASICA       7.790,18
+TOTAL 0020               33.509,66
+
+19.10.27.812.0031.1900.3.3.50.00 ESPORTE E QUALIDADE DE VIDA     2.250,00
+TOTAL 0031               2.250,00
+
+40.10.08.122.0073.1900.4.4.50.00
+ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO
+SOCIAL 13.350,03
+
+TOTAL 0073               13.350,03
+
+40.11.08.244.0066.2227.4.4.90.00 PROTECAO SOCIAL ESPECIAL     200.000,00
+40.11.08.244.0066.2227.4.4.90.00 PROTECAO SOCIAL ESPECIAL     32.226,55
+TOTAL 0066               232.226,55
+
+45.10.15.452.0114.1900.3.3.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     94.968,80
+
+TOTAL 0114               94.968,80
+
+43.10.14.422.0111.1900.4.4.50.00
+PROGRAMA DA MULHER, DA CIDADANIA, DA
+DIVERSIDADE E DOS DIREITOS HUMANOS 206.500,00
+
+43.10.14.422.0111.1900.3.3.90.00
+PROGRAMA DA MULHER, DA CIDADANIA, DA
+DIVERSIDADE E DOS DIREITOS HUMANOS 30.000,00
+
+TOTAL 0111               236.500,00
+
+20.10.13.392.0046.1900.3.3.90.00
+PROMOCAO DA
+CULTURA       14.030,50
+
+TOTAL 0046               14.030,50
+
+TOTAL                 626.835,54
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações orçamentárias
+a seguir:
+
+14.10.12.122.0020.1900.3.3.90.00 EDUCACAO BASICA       14.083,33
+14.10.12.122.0020.1900.4.4.90.00 EDUCACAO BASICA       5.175,68
+14.10.12.122.0020.1900.4.4.50.00 EDUCACAO BASICA       1.204,00
+14.10.12.122.0020.1900.3.3.50.00 EDUCACAO BASICA       13.046,65
+TOTAL 0020               33.509,66
+
+19.10.27.812.0031.1900.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     2.250,00
+TOTAL 0031               2.250,00
+
+40.10.08.122.0073.1900.3.3.50.00
+ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO
+SOCIAL 13.350,03
+
+TOTAL 0073               13.350,03
+
+40.11.08.244.0066.2226.4.4.90.00 PROTECAO SOCIAL ESPECIAL     200.000,00
+40.11.08.244.0066.2226.4.4.90.00 PROTECAO SOCIAL ESPECIAL     32.226,55
+TOTAL 0066               232.226,55
+
+45.10.15.452.0114.1900.4.4.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     14.968,80
+
+45.10.15.452.0114.1900.4.4.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     30.000,00
+
+45.10.15.452.0114.1900.3.3.90.00
+SERVIÇOS DE ZELADORIA
+URBANA     50.000,00
+
+TOTAL 0114               94.968,80
+
+43.10.14.422.0111.1900.3.3.50.00
+PROGRAMA DA MULHER, DA CIDADANIA, DA
+DIVERSIDADE E DOS DIREITOS HUMANOS 236.500,00
+
+TOTAL 0111               236.500,00
+
+20.10.13.392.0046.1900.3.3.50.00
+PROMOCAO DA
+CULTURA       14.030,50
+
+TOTAL 0046               14.030,50
+
+TOTAL                 626.835,54
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 24 de junho de 2026.
+
+Registre-se, publique-se e cumpra-se.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU
+Prefeita de Santos em Exercício
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão

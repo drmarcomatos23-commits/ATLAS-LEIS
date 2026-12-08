@@ -1,0 +1,122 @@
+---
+titulo: "Portaria n.º 128/2026 - GPM, de 29 de julho"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 128/2026 - GPM, de 29 de julho"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 4.459.985,09, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no Diário Oficial de 30/07/2026."
+data_publicacao: 2026-07-30
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12351"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12351/view"
+id_fonte: "santos-legis-12351"
+baixado_em: 2026-12-08
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 128/2026 - GPM, de 29 de julho
+
+PORTARIA N.º 128 / 2026 - GPM
+DE 29 DE JULHO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA
+IMPORTÂNCIA DE R$ 4.459.985,09, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE
+DEZEMBRO DE 2025.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU, Prefeita Municipal de Santos em exercício, usando das
+atribuições que lhe foram conferidas pelo Artigo 5º, § 2º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a
+seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+29.10.15.452.0103.1143.4.4.90.00 SERVICOS PUBLICOS E INFRAESTRUTURA   8.034,34
+TOTAL 0103               8.034,34
+
+14.10.12.365.0020.1200.4.4.90.00 EDUCACAO BASICA       30.839,73
+14.10.12.361.0020.1190.4.4.90.00 EDUCACAO BASICA       174.381,95
+TOTAL 0020               205.221,68
+
+19.10.27.812.0031.2160.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     4.487,50
+19.10.27.812.0031.2000.4.4.90.00 ESPORTE E QUALIDADE DE VIDA     9.730,00
+TOTAL 0031               14.217,50
+
+45.10.15.452.0114.3035.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     47.142,09
+45.10.15.452.0114.2963.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     18.744,48
+45.10.15.452.0114.2000.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     1.000.000,00
+45.10.15.452.0114.2000.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     2.000.000,00
+TOTAL 0114               3.065.886,57
+
+40.10.08.122.0073.2000.3.3.50.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 50.000,00
+TOTAL 0073               50.000,00
+
+22.10.04.131.0035.2028.3.3.90.00 COMUNICAÇÃO E ASSESSORIA INSTITUCIONAL   1.625,00
+TOTAL 0035               1.625,00
+
+22.10.11.334.0036.2811.3.3.90.00
+GESTAO  PROJETOS ESTRATEGICOS, FOMENTO E
+COMUNICAÇÃO INSTITUCIONAL 110.000,00
+
+TOTAL 0036               110.000,00
+
+49.11.28.846.0000.0041.3.1.90.00 OPERACOES ESPECIAIS       1.000.000,00
+TOTAL 0000               1.000.000,00
+
+23.10.18.541.0052.2910.4.4.90.00
+CONTROLE, PRESERVACAO E RECUPERACAO
+AMBIENTAL 5.000,00
+
+TOTAL 0052               5.000,00
+
+TOTAL                 4.459.985,09
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações
+orçamentárias a seguir:
+
+29.10.15.452.0103.2000.4.4.90.00 SERVICOS PUBLICOS E INFRAESTRUTURA   8.034,34
+TOTAL 0103               8.034,34
+
+14.10.12.361.0020.2093.3.3.90.00 EDUCACAO BASICA       205.221,68
+TOTAL 0020               205.221,68
+
+19.10.27.812.0031.2000.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     14.217,50
+TOTAL 0031               14.217,50
+
+45.10.15.452.0114.3035.4.4.50.00 SERVIÇOS DE ZELADORIA URBANA     47.142,09
+45.10.15.452.0114.2963.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     18.744,48
+45.10.15.452.0114.2006.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     3.000.000,00
+TOTAL 0114               3.065.886,57
+
+40.10.08.122.0073.2000.3.3.90.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 50.000,00
+TOTAL 0073               50.000,00
+
+22.10.04.131.0035.2000.4.4.90.00 COMUNICAÇÃO E ASSESSORIA INSTITUCIONAL   1.625,00
+TOTAL 0035               1.625,00
+
+22.10.11.334.0036.3811.4.4.90.00
+GESTAO  PROJETOS ESTRATEGICOS, FOMENTO E
+COMUNICAÇÃO INSTITUCIONAL 110.000,00
+
+TOTAL 0036               110.000,00
+
+49.11.28.846.0000.0038.4.4.90.00 OPERACOES ESPECIAIS       1.000.000,00
+TOTAL 0000               1.000.000,00
+
+23.10.18.542.0052.2000.3.3.90.00
+CONTROLE, PRESERVACAO E RECUPERACAO
+AMBIENTAL 5.000,00
+
+TOTAL 0052               5.000,00
+
+TOTAL                  4.459.985,09
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 29 de julho de 2026.
+Registre-se, publique-se e cumpra-se.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU
+Prefeita de Santos em Exercício
+
+ÉDER SANTANA DE OLIVEIRA
+Secretário de Finanças e Gestão em Substituição

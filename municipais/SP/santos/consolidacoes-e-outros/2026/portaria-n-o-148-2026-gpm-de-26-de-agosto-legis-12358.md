@@ -1,0 +1,109 @@
+---
+titulo: "Portaria n.º 148/2026 - GPM, de 26 de agosto"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 148/2026 - GPM, de 26 de agosto"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 2.256.516,13, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no DO de 27/08/2026."
+data_publicacao: 2026-08-27
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12358"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12358/view"
+id_fonte: "santos-legis-12358"
+baixado_em: 2026-12-08
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 148/2026 - GPM, de 26 de agosto
+
+PORTARIA N.º 148 / 2026 - GPM
+DE 26 DE AGOSTO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA
+IMPORTÂNCIA DE R$ 2.256.516,13, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE
+DEZEMBRO DE 2025.
+
+ROGÉRIO SANTOS, Prefeito Municipal de Santos, usando das atribuições que lhe foram conferidas pelo Artigo
+5º, § 2º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+45.10.15.452.0114.2037.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     12.973,33
+45.10.15.452.0114.2068.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     99.838,81
+45.10.15.452.0114.3035.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     4.537,00
+TOTAL 0114               117.349,14
+
+19.10.27.812.0031.2160.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     1.795,00
+TOTAL 0031               1.795,00
+
+14.10.12.365.0020.1200.4.4.90.00 EDUCACAO BASICA       377.808,25
+14.10.12.361.0020.1190.4.4.90.00 EDUCACAO BASICA       156.413,74
+TOTAL 0020               534.221,99
+
+49.10.04.122.0078.2017.3.1.90.00 GESTÃO E APOIO ADMINISTRATIVO E FINANCEIRO 188.000,00
+49.10.04.122.0078.4010.3.3.90.00 GESTÃO E APOIO ADMINISTRATIVO E FINANCEIRO 1.170.000,00
+TOTAL 0078               1.358.000,00
+
+12.10.04.122.0098.2000.3.3.50.00
+ADMINISTRACAO TRIBUTARIA, FINANCAS E
+FISCALIZACAO 134.150,00
+
+TOTAL 0098               134.150,00
+
+22.10.04.131.0035.2028.3.3.90.00 COMUNICAÇÃO E ASSESSORIA INSTITUCIONAL   91.000,00
+TOTAL 0035               91.000,00
+
+27.10.06.181.0101.2012.4.4.90.00 AÇÕES INTEGRADAS EM SEGURANÇA PÚBLICA   20.000,00
+TOTAL 0101               20.000,00
+
+TOTAL                 2.256.516,13
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações
+orçamentárias a seguir:
+
+45.10.15.452.0114.2037.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     12.973,33
+45.10.15.452.0114.2000.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     99.838,81
+45.10.15.452.0114.3035.4.4.50.00 SERVIÇOS DE ZELADORIA URBANA     4.537,00
+TOTAL 0114               117.349,14
+
+19.10.27.812.0031.2001.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     1.795,00
+TOTAL 0031               1.795,00
+
+14.10.12.361.0020.2093.3.3.90.00 EDUCACAO BASICA       534.221,99
+TOTAL 0020               534.221,99
+
+49.10.04.122.0078.4010.3.3.50.00 GESTÃO E APOIO ADMINISTRATIVO E FINANCEIRO 1.358.000,00
+TOTAL 0078               1.358.000,00
+
+12.10.04.122.0098.2000.3.3.90.00
+ADMINISTRACAO TRIBUTARIA, FINANCAS E
+FISCALIZACAO 70.593,00
+
+12.10.04.122.0098.2000.4.4.90.00
+ADMINISTRACAO TRIBUTARIA, FINANCAS E
+FISCALIZACAO 59.305,00
+
+12.10.04.122.0098.2000.4.4.90.00
+ADMINISTRACAO TRIBUTARIA, FINANCAS E
+FISCALIZACAO 4.252,00
+
+TOTAL 0098               134.150,00
+
+22.10.04.131.0035.2000.3.3.50.00 COMUNICAÇÃO E ASSESSORIA INSTITUCIONAL   91.000,00
+TOTAL 0035               91.000,00
+
+27.10.06.181.0101.2012.3.3.90.00 AÇÕES INTEGRADAS EM SEGURANÇA PÚBLICA   20.000,00
+TOTAL 0101               20.000,00
+
+TOTAL                 2.256.516,13
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 26 de agosto de 2026.
+Registre-se, publique-se e cumpra-se.
+
+ROGÉRIO SANTOS
+Prefeito de Santos
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão

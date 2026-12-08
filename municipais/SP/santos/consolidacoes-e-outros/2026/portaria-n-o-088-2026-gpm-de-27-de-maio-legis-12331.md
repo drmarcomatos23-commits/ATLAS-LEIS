@@ -1,0 +1,102 @@
+---
+titulo: "Portaria n.º 088/2026 - GPM, de 27 de maio"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 088/2026 - GPM, de 27 de maio"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 3.596.387,74, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicação no DO de 28/05/2026."
+data_publicacao: 2026-05-28
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12331"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12331/view"
+id_fonte: "santos-legis-12331"
+baixado_em: 2026-12-08
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 088/2026 - GPM, de 27 de maio
+
+PORTARIA N.º 088 / 2026 - GPM
+DE 27 DE MAIO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA
+DE R$ 3.596.387,74, AUTORIZADO PELO ARTIGO 5º, § 2º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU, Prefeita Municipal de Santos em exercício, usando das atribuições
+que lhe foram conferidas pelo Artigo 5º, § 2º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+14.11.12.361.0020.2193.3.1.90.00 EDUCACAO BASICA       1.500.000,00
+14.11.12.365.0020.2194.3.1.90.00 EDUCACAO BASICA       1.500.000,00
+TOTAL 0020               3.000.000,00
+
+19.10.27.812.0031.1141.4.4.90.00 ESPORTE E QUALIDADE DE VIDA     75.550,14
+19.10.27.812.0031.2000.4.4.90.00 ESPORTE E QUALIDADE DE VIDA     9.482,10
+TOTAL 0031               85.032,24
+
+20.10.13.392.0046.2000.3.3.90.00 PROMOCAO DA CULTURA       12.000,00
+20.10.13.392.0046.2000.3.3.90.00 PROMOCAO DA CULTURA       10.000,00
+20.10.13.392.0046.2173.3.3.90.00 PROMOCAO DA CULTURA       186.377,00
+TOTAL 0046               208.377,00
+
+44.10.04.122.0112.2000.4.4.90.00
+PLANEJAMENTO DE ASSUNTOS EXECUTIVO, LEGISLATIVO E
+METROPOLITANO 88.000,00
+
+TOTAL 0112               88.000,00
+
+23.14.15.451.0006.4503.3.3.90.00 DESENVOLVIMENTO, PLANEJAMENTO E PROJETOS URBANOS 214.978,50
+TOTAL 0006               214.978,50
+
+TOTAL                 3.596.387,74
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações
+orçamentárias a seguir:
+
+14.11.12.361.0020.2193.4.4.90.00 EDUCACAO BASICA       1.500.000,00
+14.11.12.365.0020.2194.4.4.90.00 EDUCACAO BASICA       1.500.000,00
+TOTAL 0020               3.000.000,00
+
+19.10.27.812.0031.2001.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     75.550,14
+19.10.27.812.0031.2000.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     9.482,10
+TOTAL 0031               85.032,24
+
+20.10.13.392.0046.3182.3.3.50.00 PROMOCAO DA CULTURA       208.377,00
+TOTAL 0046               208.377,00
+
+44.10.04.122.0112.2000.3.3.50.00
+PLANEJAMENTO DE ASSUNTOS EXECUTIVO, LEGISLATIVO E
+METROPOLITANO 2.000,00
+
+44.10.04.122.0112.2000.3.3.90.00
+PLANEJAMENTO DE ASSUNTOS EXECUTIVO, LEGISLATIVO E
+METROPOLITANO 20.000,00
+
+44.10.04.122.0112.2000.3.3.90.00
+PLANEJAMENTO DE ASSUNTOS EXECUTIVO, LEGISLATIVO E
+METROPOLITANO 56.000,00
+
+44.10.04.122.0112.2000.3.3.90.00
+PLANEJAMENTO DE ASSUNTOS EXECUTIVO, LEGISLATIVO E
+METROPOLITANO 10.000,00
+
+TOTAL 0112               88.000,00
+
+23.14.15.451.0006.1945.4.4.90.00 DESENVOLVIMENTO, PLANEJAMENTO E PROJETOS URBANOS 214.978,50
+TOTAL 0006               214.978,50
+
+TOTAL                  3.596.387,74
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 27 de maio de 2026.
+
+Registre-se, publique-se e cumpra-se.
+
+AUDREY KLEYS CABRAL DE OLIVEIRA DINAU
+Prefeita de Santos em Exercício
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão
