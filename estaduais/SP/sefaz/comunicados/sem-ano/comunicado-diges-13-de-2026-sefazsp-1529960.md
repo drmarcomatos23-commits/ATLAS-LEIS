@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Comunicado-DIGES-13-de-2026.aspx"
 id_fonte: "sefazsp-1529960"
-baixado_em: 2026-12-07
-modificado_na_fonte: "2026-12-07T15:00:40Z"
+baixado_em: 2026-12-08
+modificado_na_fonte: "2026-12-08T15:00:50Z"
 ---
 
 # Comunicado DIGES 13 de 2026
