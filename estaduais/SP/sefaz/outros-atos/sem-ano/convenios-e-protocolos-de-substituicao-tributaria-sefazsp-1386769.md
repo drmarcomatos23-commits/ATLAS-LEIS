@@ -7,8 +7,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/ConveniosProtocolosSubstituicaoTributaria.aspx"
 id_fonte: "sefazsp-1386769"
-baixado_em: 2026-11-12
-modificado_na_fonte: "2026-09-22T17:42:05Z"
+baixado_em: 2026-12-09
+modificado_na_fonte: "2026-12-09T17:38:01Z"
 ---
 
 # Convênios e Protocolos de Substituição Tributária
@@ -28,9 +28,7 @@ Os textos completos dos convênios e pro​tocolos, referidos neste anexo estão
 | **CONVÊNIOS ICMS ST – Firmados por todos os Estados**  **Pelos quais o contribuinte paulista deve reter o imposto por substituição tributária quando remeter mercadoria para outro Estado e, da mesma maneira, o contribuinte de outro Estado deve reter o imposto por substituição tributária quando remeter mercadoria para São Paulo.** |
 | --- |
 | **CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO -** Convênio ICMS- 111/17, de 29 de setembro de 2017. |
-| **PETRÓLEO, COMBUSTÍVEIS OU LUBRIFICANTES, DELE DERIVADOS, e ÁLCOOL CARBURANTE -** Convênio ICMS-110/07, de 28-09-2007, a partir de 01-7-08. |
-| **PNEUMÁTICOS E AFINS -** Convênio ICMS-102/17, de 29 de setembro de 2017. |
-| **TINTAS, VERNIZES E OUTROS PRODUTOS DA INDÚSTRIA QUÍMICA -** Convênio ICMS-118/17, de 29 de setembro de 2017.  (Exclusão de Santa Catarina pelo Convênio ICMS 118/17) |
+| **PETRÓLEO, COMBUSTÍ​VEIS OU LUBRIFICANTES, DELE DERIVADOS, e ÁLCOOL CARBURANTE -** Convênio ICMS-110/07, de 28-09-2007, a partir de 01-7-08. |
 | **VEÍCULOS DE DUAS RODAS MOTORIZADOS -** Convênio ICMS-200/17, de 15 de dezembro de 2017. |
 | **VEÍCULOS -** Convênio ICMS-199/17, de 15 de dezembro de 2017. |
 

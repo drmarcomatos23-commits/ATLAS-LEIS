@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-54-de-2026.aspx"
 id_fonte: "sefazsp-1529942"
-baixado_em: 2026-12-08
-modificado_na_fonte: "2026-12-08T15:00:44Z"
+baixado_em: 2026-12-09
+modificado_na_fonte: "2026-12-09T15:00:43Z"
 ---
 
 # Portaria SRE 54 de 2026
