@@ -9,3 +9,4 @@
 {"data": "2026-12-05", "item": "2026-12-03", "erro": "HTTPError('404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?secao=do1&data=03-12-2026')"}
 {"data": "2026-12-06", "item": "2026-12-03", "erro": "HTTPError('502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?secao=do1&data=03-12-2026')"}
 {"data": "2026-12-07", "item": "2026-12-03", "erro": "HTTPError('404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?secao=do1&data=03-12-2026')"}
+{"data": "2026-12-11", "item": "2026-12-09", "erro": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.gov.br\\', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host=\\'www.gov.br\\', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))'))"}
