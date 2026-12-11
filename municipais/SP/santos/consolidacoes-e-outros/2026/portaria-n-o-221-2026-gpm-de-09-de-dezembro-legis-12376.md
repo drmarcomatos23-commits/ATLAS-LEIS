@@ -1,0 +1,123 @@
+---
+titulo: "Portaria n.º 221/2026 - GPM, de 09 de dezembro"
+uf: "SP"
+municipio: "Santos"
+tipo: "Portaria n.º 221/2026 - GPM, de 09 de dezembro"
+data:
+ementa: "REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA DE R$ 6.607.298,37, AUTORIZADO PELO ARTIGO 5º, III, § 2º E § 4º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025."
+versao_texto: "arquivo publicado no LEGIS (Prefeitura de Santos); conferir a compilação"
+publicacao: "Publicado no Diário Oficial do Município, nas páginas 07 e 08. Disponível em: https://diariooficial.santos.sp.gov.br/edicoes/inicio/download/2026-12-10"
+fonte: "https://egov.santos.sp.gov.br/legis/documents/12376"
+arquivo: "https://egov.santos.sp.gov.br/legis/documents/12376/view"
+id_fonte: "santos-legis-12376"
+baixado_em: 2026-12-11
+etiquetas: "Suplementação"
+---
+
+# Portaria n.º 221/2026 - GPM, de 09 de dezembro
+
+PORTARIA N.º 221/ 2026 - GPM
+DE 09 DE DEZEMBRO DE 2026
+
+REMANEJA RECURSOS DE DOTAÇÃO DENTRO DA MESMA CATEGORIA DE PROGRAMAÇÃO, NA IMPORTÂNCIA
+DE R$ 6.607.298,37, AUTORIZADO PELO ARTIGO 5º, III, § 2º E § 4º, DA LEI Nº 4.712 DE 29 DE DEZEMBRO DE 2025.
+
+ROGÉRIO SANTOS, Prefeito Municipal de Santos, usando das atribuições que lhe foram conferidas pelo Artigo 5º, III, § 2º
+e § 4º, da Lei nº 4.712 de 29 de dezembro de 2025, baixa a seguinte:
+
+PORTARIA:
+
+Art. 1º. - Ficam remanejados recursos de forma a suplementar as seguintes dotações do orçamento vigente:
+
+40.10.08.122.0073.1900.3.3.90.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 43.692,62
+TOTAL 0073               43.692,62
+
+40.11.08.244.0064.2204.3.3.90.00 PROTECAO SOCIAL BASICA       23.270,45
+TOTAL 0064               23.270,45
+
+14.10.12.122.0020.1900.4.4.90.00 EDUCACAO BASICA       25.734,00
+14.10.12.122.0020.1900.4.4.50.00 EDUCACAO BASICA       297.299,00
+TOTAL 0020               323.033,00
+
+23.10.18.542.0052.1900.4.4.50.00 CONTROLE, PRESERVACAO E RECUPERACAO AMBIENTAL 4.881,10
+TOTAL 0052               4.881,10
+
+19.10.27.812.0031.1900.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     17.002,00
+19.10.27.812.0031.1900.3.3.90.00 ESPORTE E QUALIDADE DE VIDA     35.450,00
+TOTAL 0031               52.452,00
+
+15.10.10.122.0069.5900.4.4.90.00 GESTÃO DO SUS         2.800.000,00
+TOTAL 0069               2.800.000,00
+
+15.10.10.301.0057.2327.3.1.90.00 ATENÇÃO PRIMARIA À SAÚDE     1.122.100,00
+TOTAL 0057               1.122.100,00
+
+15.10.10.305.0062.2328.3.1.90.00 VIGILANCIA EM SAÚDE       900.000,00
+TOTAL 0062               900.000,00
+
+15.10.10.122.0071.2329.3.3.91.00 GABINETE E UNIDADES ADMINISTRATIVAS   160.000,00
+15.10.10.122.0071.2329.3.1.90.00 GABINETE E UNIDADES ADMINISTRATIVAS   1.000.000,00
+TOTAL 0071               1.160.000,00
+
+45.10.15.452.0114.1900.3.3.90.00 SERVIÇOS DE ZELADORIA URBANA     62.869,20
+TOTAL 0114               62.869,20
+
+20.10.13.392.0046.1900.3.3.90.00 PROMOCAO DA CULTURA       115.000,00
+TOTAL 0046               115.000,00
+
+TOTAL                 6.607.298,37
+
+Art. 2º. - Para atendimento do artigo 1º serão transferidos recursos oriundos da anulação parcial das dotações orçamentárias
+a seguir:
+
+40.10.08.122.0073.1900.3.3.50.00 ADMINISTRAÇÃO GERAL - DESENVOLVIMENTO SOCIAL 43.692,62
+TOTAL 0073               43.692,62
+
+40.11.08.244.0064.2204.3.3.90.00 PROTECAO SOCIAL BASICA       23.270,45
+TOTAL 0064               23.270,45
+
+23.10.18.542.0052.1900.3.3.50.00 CONTROLE, PRESERVACAO E RECUPERACAO AMBIENTAL 4.881,10
+TOTAL 0052               4.881,10
+
+19.10.27.812.0031.1900.4.4.90.00 ESPORTE E QUALIDADE DE VIDA     50.000,00
+19.10.27.812.0031.1900.4.4.50.00 ESPORTE E QUALIDADE DE VIDA     2.452,00
+TOTAL 0031               52.452,00
+
+15.10.10.122.0069.5900.4.4.50.00 GESTÃO DO SUS         2.800.000,00
+TOTAL 0069               2.800.000,00
+
+15.10.10.301.0057.2327.3.1.91.00 ATENÇÃO PRIMARIA À SAÚDE     470.000,00
+15.10.10.301.0057.2327.3.1.90.00 ATENÇÃO PRIMARIA À SAÚDE     52.100,00
+15.10.10.301.0057.2327.3.3.91.00 ATENÇÃO PRIMARIA À SAÚDE     600.000,00
+TOTAL 0057               1.122.100,00
+
+15.10.10.305.0062.2328.3.1.91.00 VIGILANCIA EM SAÚDE       900.000,00
+TOTAL 0062               900.000,00
+
+15.10.10.122.0071.2114.3.3.90.00 GABINETE E UNIDADES ADMINISTRATIVAS   1.160.000,00
+TOTAL 0071               1.160.000,00
+
+45.10.15.452.0114.1900.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     1.803,20
+45.10.15.452.0114.1900.4.4.90.00 SERVIÇOS DE ZELADORIA URBANA     61.066,00
+TOTAL 0114               62.869,20
+
+14.10.12.122.0020.1900.3.3.90.00 EDUCACAO BASICA       734,00
+14.10.12.122.0020.1900.3.3.50.00 EDUCACAO BASICA       140.299,00
+14.10.12.122.0020.1900.3.3.50.00 EDUCACAO BASICA       182.000,00
+TOTAL 0020               323.033,00
+
+20.10.13.392.0046.1900.4.4.90.00 PROMOCAO DA CULTURA       50.000,00
+20.10.13.392.0046.1900.3.3.50.00 PROMOCAO DA CULTURA       50.000,00
+20.10.13.392.0046.1900.3.3.50.00 PROMOCAO DA CULTURA       15.000,00
+TOTAL 0046               115.000,00
+
+TOTAL                 6.607.298,37
+
+Art. 3º - Esta portaria entra em vigor na data da publicação, retroagindo seus efeitos a 09 de dezembro de 2026.
+Registre-se, publique-se e cumpra-se.
+
+ROGÉRIO SANTOS
+Prefeito de Santos
+
+ADRIANO LUIZ LEOCADIO
+Secretário de Finanças e Gestão
