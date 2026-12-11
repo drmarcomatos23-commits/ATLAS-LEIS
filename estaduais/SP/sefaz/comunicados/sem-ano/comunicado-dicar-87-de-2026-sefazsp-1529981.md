@@ -8,8 +8,8 @@ data:
 versao_texto: "texto do Portal de Legislação Tributária da SEFAZ-SP (pode estar consolidado)"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/Comunicado-DICAR-87-de-2026.aspx"
 id_fonte: "sefazsp-1529981"
-baixado_em: 2026-12-09
-modificado_na_fonte: "2026-12-09T15:00:45Z"
+baixado_em: 2026-12-11
+modificado_na_fonte: "2026-12-10T15:00:45Z"
 ---
 
 # Comunicado DICAR 87 de 2026
