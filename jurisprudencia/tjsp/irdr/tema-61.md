@@ -7,7 +7,7 @@ data:
 ementa: "Servidor - Enfermagem - Majoração - Insalubridade - COVID 19"
 versao_texto: "página do NUGEP/TJ-SP"
 fonte: "https://www.tjsp.jus.br/NugepNac/Irdr/DetalheTema?codigoNoticia=112779&pagina=1"
-baixado_em: 2026-11-02
+baixado_em: 2026-12-16
 ---
 
 # Tema 61 de IRDR do TJ-SP
@@ -23,6 +23,8 @@ baixado_em: 2026-11-02
 **Data de Admissão:** 23/09/2025
 
 **Data de Publicação do** [Acórdão de Admissibilidade](https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=19747263&cdForo=0): 26/09/2025
+
+**Mérito julgado**: 11/12/2026
 
 **Suspensão:** SIM (Suspender em primeira e segunda instância até a fase ordinária\*)
 
