@@ -9,8 +9,8 @@ situacao: "Afetado"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
 fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
 id_fonte: "tst-irr-98"
-baixado_em: 2026-11-06
-atualizacao_fonte: "25/03/2026"
+baixado_em: 2026-12-18
+atualizacao_fonte: "17/12/2026"
 ---
 
 # Tema de recurso repetitivo (IRR) nº 98 do TST
@@ -41,6 +41,6 @@ Afetado
   "questao": "É válida a norma regulamentar que considera, nas promoções por antiguidade, além do tempo de serviço, critérios objetivos de avaliação, como a vinculação do número de trabalhadores promovíveis às disponibilidades financeiras da empresa?",
   "situacao": "Afetado",
   "tipo": "IRR",
-  "ultimaAtualizacao": "25/03/2026"
+  "ultimaAtualizacao": "17/12/2026"
 }
 ```

@@ -9,8 +9,8 @@ situacao: "Admitido"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
 fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
 id_fonte: "tst-irdr-2"
-baixado_em: 2026-11-15
-atualizacao_fonte: "14/11/2026"
+baixado_em: 2026-12-18
+atualizacao_fonte: "17/12/2026"
 ---
 
 # Tema de IRDR nº 2 do TST
@@ -49,6 +49,6 @@ Admitido
     }
   ],
   "tipo": "IRDR",
-  "ultimaAtualizacao": "14/11/2026"
+  "ultimaAtualizacao": "17/12/2026"
 }
 ```

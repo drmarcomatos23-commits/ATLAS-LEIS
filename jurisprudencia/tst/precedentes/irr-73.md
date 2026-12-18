@@ -5,12 +5,12 @@ tipo: "Tema de recurso repetitivo (IRR)"
 numero: "73"
 data:
 ementa: "É do empregado ou do empregador o ônus de comprovar a impossibilidade de controle da jornada externa de trabalho?"
-situacao: "Acórdão Publicado (RE Pendente)"
+situacao: "Transitado em julgado"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
 fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
 id_fonte: "tst-irr-73"
-baixado_em: 2026-11-06
-atualizacao_fonte: "17/07/2026"
+baixado_em: 2026-12-18
+atualizacao_fonte: "17/12/2026"
 ---
 
 # Tema de recurso repetitivo (IRR) nº 73 do TST
@@ -25,7 +25,7 @@ atualizacao_fonte: "17/07/2026"
 
 ## Situação
 
-Acórdão Publicado (RE Pendente)
+Transitado em julgado
 
 ## Registro original do CNJ
 
@@ -47,9 +47,9 @@ Acórdão Publicado (RE Pendente)
     }
   ],
   "questao": "É do empregado ou do empregador o ônus de comprovar a impossibilidade de controle da jornada externa de trabalho?",
-  "situacao": "Acórdão Publicado (RE Pendente)",
+  "situacao": "Transitado em julgado",
   "tese": "É do empregador o ônus de comprovar a impossibilidade de controle da jornada de trabalho externo, por se tratar de fato impeditivo do direito do trabalhador.<br>",
   "tipo": "IRR",
-  "ultimaAtualizacao": "17/07/2026"
+  "ultimaAtualizacao": "17/12/2026"
 }
 ```
