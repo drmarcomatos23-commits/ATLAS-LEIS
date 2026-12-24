@@ -4,11 +4,11 @@ tribunal: "TJSP"
 tipo: "Tema de IRDR"
 numero: "50"
 data:
-ementa: "Prazos – Suspensão – Greve – Caminhoneiros – 2018 (MÉRITO JULGADO)"
-situacao: "MÉRITO JULGADO"
+ementa: "Prazos – Suspensão – Greve – Caminhoneiros – 2018 (TRÂNSITO EM JULGADO)"
+situacao: "TRÂNSITO EM JULGADO"
 versao_texto: "página do NUGEP/TJ-SP"
 fonte: "https://www.tjsp.jus.br/NugepNac/Irdr/DetalheTema?codigoNoticia=83605&pagina=1"
-baixado_em: 2026-11-02
+baixado_em: 2026-12-24
 ---
 
 # Tema 50 de IRDR do TJ-SP
@@ -41,11 +41,9 @@ baixado_em: 2026-11-02
 
 **Recursos Especial e Extraordinário inadmitidos (publicação):** 04/09/2023
 
-**Situação no Superior Tribunal de Justiça:** [AREsp nº 2588240](https://processo.stj.jus.br/processo/pesquisa/?termo=2217263-95.2021.8.26.0000&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO)
+**Situação no Superior Tribunal de Justiça:** [AREsp nº 2588240](https://processo.stj.jus.br/processo/pesquisa/?termo=2217263-95.2021.8.26.0000&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO) - **Transitado em julgado em 18/11/2026.**
 
-**Suspensão:** Sobrestar em primeiro e segundo graus até a fase ordinária\* (há AREsp pendente).
-
-\*Anterior à fase dos recursos especial e extraordinário.
+**Suspensão:** Cessada com o trânsito em julgado - 18/11/2026.
 
 **Questão submetida a julgamento:**INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. PEDIDO DE FIXAÇÃO DE ENTENDIMENTO ACERCA DO ALCANCE DA SUSPENSÃO DE PRAZOS PROCESSUAIS DETERMINADA EM COMUNICADOS DA E. PRESIDÊNCIA DO TJSP NA OPORTUNIDADE DA GREVE DOS CAMINHONEIROS. Demonstração da existência de decisões conflitantes quanto à mesma questão unicamente de direito. Inexistência de incidente análogo já afetado às Cortes Superiores. Pendência de recurso em relação à causa principal que originou o incidente. Requisito preenchido. Uniformização que visa proporcionar segurança jurídica, isonomia e previsibilidade aos jurisdicionados - Incidente admitido.
 
