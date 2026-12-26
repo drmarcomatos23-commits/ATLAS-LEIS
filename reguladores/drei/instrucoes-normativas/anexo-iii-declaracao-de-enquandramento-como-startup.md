@@ -7,24 +7,37 @@ situacao: "em vigor (segundo a página do DREI)"
 revogada: false
 versao_texto: "PDF publicado pelo DREI (inclui versões atualizadas/compiladas)"
 fonte: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas"
-arquivo: "https://api.whatsapp.com/send?text=https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/Anexo3IN0325.pdf"
-baixado_em: 2026-12-25
+arquivo: "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/Anexo3IN0325.pdf/@@display-file/file"
+baixado_em: 2026-12-26
 ---
 
 # Anexo III - Declaração de enquandramento como startup.
 
-Compartilhe no WhatsApp
+MINISTÉRIO DO EMPREENDEDORISMO, DA MICROEMPRESA E DA EMPRESA DE
+PEQUENO PORTE
+Secretaria Nacional de Microempresa e Empresa de Pequeno Porte
+Diretoria Nacional de Registro Empresarial e Integração
 
-## Compartilhe no WhatsApp
+ANEXO III
 
-https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/Anexo3IN0325.pdf
+Os cooperados declaram, sob as penas da lei, que a sociedade se enquadra como startup,
+nos termos da Lei Complementar nº 182, de 2021, por atuar em atividade que se caracteriza pela inovação
+aplicada a modelo de negócios ou a produtos ou serviços ofertados.
 
-[Abrir app](https://web.whatsapp.com/send/?text=https%3A%2F%2Fwww.gov.br%2Fempresas-e-negocios%2Fpt-br%2Fdrei%2Flegislacao%2Finstrucoes-normativas%2Farquivos-instrucoes-normativas-em-vigor%2FAnexo3IN0325.pdf "Compartilhe no WhatsApp")
+Local e data.
 
-#### Não tem o app?
+Documento assinado eletronicamente
+NOME
 
-#### [Baixar agora](https://www.whatsapp.com/dl?wame_funnel=1)
-
-## Parece que você ainda não instalou o WhatsApp.
-
-[Baixar app](https://www.whatsapp.com/dl?wame_funnel=1)
+Documento assinado eletronicamente por Flavia Regina Britto Gonçalves,
+Diretor(a), em 03/10/2025, às 17:38, conforme horário oficial de Brasília, com
+fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+A autenticidade deste documento pode ser conferida no site
+https://colaboragov.sei.gov.br/sei/controlador_externo.php?
+acao=documento_conferir&id_orgao_acesso_externo=0, informando o código
+verificador 52191194 e o código CRC 08E2030C.
+Referência: Processo nº 16100.004402/2024-71. SEI nº 52191194
+DA DECLARAÇÃO DE ENQUADRAMENTO COMO STARTUP
+(Alínea "A", do inciso III, do § 1º, do Art. 4º da Lei Complementar nº 182, de 2021)
+Anexo III - Declaração de Enquadramento como Startup. (52191194)         SEI 16100.004402/2024-71 / pg. 1
